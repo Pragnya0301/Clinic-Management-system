@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Direction | Work Assistance Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <section id="login-section">
+            <h1>Direction Login</h1>
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="login()">Enter System</button>
+        </section>
+
+        <section id="receptionist-view" class="hidden">
+            <h2>Receptionist Dashboard</h2>
+            <div class="card">
+                <h3>Register Patient</h3>
+                <input type="text" id="p-name" placeholder="Patient Name">
+                <input type="number" id="p-age" placeholder="Age">
+                <button id="btn-generate">Generate Token & Save</button>
+            </div>
+            <div id="billing-area">
+                <h3>Pending Bills</h3>
+                <ul id="billing-list"></ul>
+            </div>
+        </section>
+
+        <section id="doctor-view" class="hidden">
+            <h2>Doctor's Queue</h2>
+            <div id="patient-queue">
+                </div>
+        </section>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
